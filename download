@@ -1,0 +1,10 @@
+*.xlsm
+*.xlsx
+matches.txt
+correction_matches.txt
+changes.txt
+word_changes.txt
+medical_dictionary.txt
+custom_terms.txt
+.venv/
+__pycache__/
